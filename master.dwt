@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html dir="rtl" xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
+<!-- #BeginEditable "doctitle" -->
+<title></title>
+<!-- #EndEditable -->
+<link href="styles/style2.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+.auto-style1 {
+	font-size: x-large;
+}
+.auto-style3 {
+	direction: rtl;
+}
+.auto-style4 {
+	text-align: center;
+	color: #3D6C87;
+}
+.auto-style5 {
+	font-size: x-large;
+	text-align: center;
+	color: #3D6C87;
+}
+.auto-style6 {
+	color: #3D6C87;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Begin Container -->
+<div id="container">
+	<!-- Begin Masthead -->
+	<div id="masthead">
+		<h1>جامعة بنها</h1>
+		<h3 class="auto-style1">كلية التربية النوعية </h3>
+		<h3>قسم إعداد معلم حاسب الى لذوى الإحتياجات الخاصة</h3>
+	</div>
+	<!-- End Masthead -->
+	<!-- Begin Navigation -->
+	<div id="navigation">
+		<p class="auto-style5">الرئيسية</p>
+		<span class="auto-style1">
+		<p class="auto-style4">من نحن</p>
+		<p class="auto-style4">اخبارنا</p>
+		<p class="auto-style4">التقويم</p>
+		<p class="auto-style4">معرض الصور</p>
+		<p class="auto-style4">الروابط</p>
+		<p class="auto-style4">الأسئلة الشائعة</p>
+		<p class="auto-style4">اتصل بنا</span></p>
+		<p class="auto-style6">&nbsp;</p>
+		<p>&nbsp;</p>
+		<p>&nbsp;</p>
+		<p>&nbsp;</p>
+	</div>
+	<!-- End Navigation -->
+	<!-- Begin Content -->
+	<div id="content">
+		<!-- #BeginEditable "content" -->
+		<h2>Heading 2</h2>
+		<p>insert content here</p>
+		<!-- #EndEditable "content" --></div>
+	<!-- End Content -->
+	<!-- Begin Footer -->
+	<div id="footer">
+		<p class="auto-style3"><a href="default.html"><span dir="rtl">الرئيسية</span></a><span dir="rtl"> | <a href="about/default.html">من نحن</a> 
+		| <a href="news/default.html">أخبارنا</a> | <a href="calendar/default.html">
+		التقويم</a> | <a href="photo_gallery/default.html">معرض الصور</a> |
+		<a href="information_links/default.html">الروابط</a> |
+		<a href="faq/default.html">الأسئلة الشائعة</a> | </span> <a href="contact/default.html">
+		<span dir="rtl">اتصل بنا</span></a></p>
+	</div>
+	<!-- End Footer --></div>
+<!-- End Container -->
+
+</body>
+
+</html>
